@@ -8,7 +8,7 @@ This is the Macaulrt Addon, which is currently still under development. I hope t
 
 ## ✨ Features
 
-* **Station Facilities**: Custom 3D models inspired by Macau LRT stations (such as Barra Station), including platform screen doors and fare gates.
+* **Station Facilities**: Custom Blockbench 3D models inspired by Macau LRT stations (such as Barra Station), including platform screen doors and fare gates.
 * **Local Transit Elements**: High-detail Macau public transit props, signage, and station infrastructure designed with authentic local aesthetics.
 * **MTR Integration**: Built on top of the MTR mod architecture for seamless integration with existing Minecraft transit networks.
 
